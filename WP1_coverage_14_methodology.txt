@@ -1,0 +1,7 @@
+WP1 coverage report — 14 station records
+
+Source: WP1_pilot_scored_review.xlsx, Field evidence sheet. Includes 13 historical addresses and one unverified Schaller candidate; addresses are not necessarily distinct companies. Ten substantive template fields, 14 records per field.
+
+Filled means the displayed value is not blank or unknown; partial findings, estimates and minima count as filled, not as verified. Unknown is not a negative answer. Confidence labels are provisional transformations of historical evidence statuses, not calibrated probabilities or new independent verification. Source-present means a URL is listed, including for unknown values; it does not establish support, access or current validity. Source availability is not the same as accuracy. SGA combines damage or valuation; GGA is a narrower historical proxy. Locations and lane estimates may be minima rather than totals. Schaller affiliation remains unknown.
+
+Coverage is not extraction accuracy or market coverage. Historical evidence dates primarily to 21–22 November 2026. Time/cost per station and source-category breakdown are not established by this report. Review source rights and personal information before sharing.

@@ -1,0 +1,11 @@
+﻿Target field,Filled N,Total M,Filled %,Unknown N,High confidence,Medium confidence,Low confidence,Unknown confidence,Source URL present,Source URL unavailable
+Überwachungsorganisation,13,14,92.9,1,3,10,0,1,13,1
+Name,14,14,100.0,0,8,5,1,0,13,1
+# Standorte,8,14,57.1,6,0,8,0,6,13,1
+Adresse,14,14,100.0,0,10,3,1,0,14,0
+PTI,13,14,92.9,1,3,10,0,1,13,1
+SGA,3,14,21.4,11,1,2,0,11,13,1
+GGA,0,14,0.0,14,0,0,0,14,9,5
+# Mitarbeiter,0,14,0.0,14,0,0,0,14,10,4
+# Gassen,3,14,21.4,11,0,1,2,11,10,4
+Rechtsform,5,14,35.7,9,4,1,0,9,10,4
