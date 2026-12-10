@@ -1,0 +1,3 @@
+origin,destination,address,distance_km,duration_seconds,within_15_min,method,limitations
+Schaller,TÜV SÜD Regensburg,Friedenstraße 6,2.42,277,yes,OSRM driving traffic-unaware,Unverified entrances; limited comparison sample
+Schaller,TÜV SÜD Regensburg,Donaustaufer Straße 160,4.08,460,yes,OSRM driving traffic-unaware,Unverified entrances; limited comparison sample

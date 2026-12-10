@@ -1,0 +1,34 @@
+WP1 COVERAGE REVIEW — HISTORICAL LABELS, NOT NEW VERIFICATION
+
+Scope and result
+The WP1_client_review package contains 13 historical station identities plus one separate unverified Schaller candidate, and 168 station-field rows (156 historical plus 12 candidate rows). Counts below cover only the historical 13. Schaller's affiliation is unknown; the reported own site returned 404 and is a search lead, not proof. On 10 December 2026 AI reported one visible lane in five Google Places photos, low confidence and unverified, not a total. Counts below are historical client-supplied status labels, not newly verified facts or current operational coverage. They do not establish a complete market census or station-level approval. No external calls or source modifications were made for this review.
+
+Field coverage (confirmed / partial / unknown; each field has 13 rows)
+Working organization                         3 / 10 /  0
+Company operating the station                8 /  5 /  0
+Company legal form                           4 /  1 /  8
+Number of company inspection locations       0 /  8 /  5
+Address of selected station                 10 /  3 /  0
+Addresses of other company locations         0 / 10 /  3
+Conducts vehicle inspections                 3 / 10 /  0
+Assesses vehicle damage                       2 /  0 / 11
+Assesses vehicle value                        1 /  1 / 11
+Performs court expert assessments             0 /  0 / 13
+Number of company employees                   0 /  7 /  6
+Number of inspection lines at station         0 /  2 / 11
+TOTAL                                        31 / 57 / 68
+
+Method
+Count each historical row of WP1_review.csv once, excluding station_id candidate-schaller, grouped by exact field name and confirmation_status. Map подтверждено to confirmed, частично to partial and неизвестно to unknown; zero means no row carries that label, not proof of absence. The historical subset contains 156 rows, 13 distinct station IDs and no duplicate station-ID/field keys. Counts sum to 13 for every field and 156 overall. The package's READ_ME_FIRST.txt describes matching the original client CSV to the historical snapshot by station ID and exact field name, with names and addresses checked; this review did not independently reproduce that original-source match or verify external evidence. The client value and status, not the historical annotation, determine these counts.
+
+Discrepancy audit
+- The package states the same aggregate 31/57/68; independently counted CSV rows agree. Its 20 blank client source_urls also agree: 18 unknown and 2 partial. A blank is not a negative finding; historical sources are context, not automatic field-level validation.
+- 26 rows have textually different client and historical values after trimming outer whitespace. This is a text comparison, not 26 established factual contradictions: 10 working-organization values and 10 inspection values mostly add dated qualification; 5 location-count rows have client 'unknown' versus specific historical findings; and 1 other-location row differs in address. Do not silently replace the conservative values.
+- For station7, the client other-location value names Einsteinstrasse 5 and explicitly says common legal ownership is unestablished; the historical value names Hochstraße 3. Their relationship and whether the historical entry refers back to the selected station require review, not automatic reconciliation.
+- The five unknown location counts concern station2, station4, station5, station6 and station7; historical entries include candidate counts, but the client status is unknown. Multiple station rows can relate to the same company, so these are station-field counts, not independent company counts.
+- Station8's historical organization text includes an unconfirmed GTÜ lead while the client value is dated KÜS; neither the lead nor the label should be promoted to a current verified finding.
+
+Delivery cautions
+This is a conservative historical review subset, not a verified current inventory. Statuses and historical claims must retain their dates and limitations. Unknown is not 'no'; partial is not confirmed; a station-wide source repeated across fields need not support each field. Links were not checked and geographic scope, duplicates, legal ownership, attribution and all facts require client review. Historical coordinates and distance are not verified location or travel-time evidence. Import the UTF-8 BOM, semicolon-delimited CSV with spreadsheet formula execution and automatic link following disabled; source text is unmodified. Keep the CSV and snapshot alongside this review and avoid presenting the summary as current verification.
+
+Inputs: WP1_client_review/WP1_review.csv and WP1_client_review/READ_ME_FIRST.txt. The accompanying historical_source_snapshot.json is referenced by the package; its full contents were not independently audited in this review.

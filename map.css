@@ -1,0 +1,21 @@
+.pilot-map { color: #20313c; font-family: inherit; }
+.pilot-map__heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .35rem 1rem; margin-bottom: .75rem; }
+.pilot-map__heading strong { font-size: 1rem; }
+.pilot-map__heading span, .pilot-map__note { color: #536773; font-size: .8rem; }
+.pilot-map__canvas { display: block; width: 100%; height: auto; border: 1px solid #d6e1e1; border-radius: 8px; background: #f1f6f5; }
+.pilot-map__background { fill: #f1f6f5; }
+.pilot-map__point path, .pilot-map__point circle { stroke: #fff; stroke-width: 3px; vector-effect: non-scaling-stroke; }
+.pilot-map__point--station path { fill: #174a64; }
+.pilot-map__point--business circle { fill: #a15431; }
+.pilot-map__north { fill: #536773; font: 600 14px sans-serif; }
+.pilot-map__note { margin: .5rem 0; }
+.pilot-map__legend { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: .65rem; font-size: .8rem; }
+.pilot-map__legend span { display: inline-flex; align-items: center; gap: .5rem; }
+.pilot-map__key { display: inline-block; width: 10px; height: 10px; flex: none; }
+.pilot-map__key--station { background: #174a64; transform: rotate(45deg); }
+.pilot-map__key--business { background: #a15431; border-radius: 50%; }
+.pilot-map__empty { padding: 2rem 1rem; text-align: center; background: #f1f6f5; border-radius: 8px; }
+@media (forced-colors: active) {
+  .pilot-map__point path, .pilot-map__point circle { fill: CanvasText; stroke: Canvas; }
+  .pilot-map__key { background: CanvasText; }
+}

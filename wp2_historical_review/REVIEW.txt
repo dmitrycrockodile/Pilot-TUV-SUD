@@ -1,0 +1,33 @@
+WP2 — historical public-site route sample for client review
+
+Status: retrospective illustration, not a current or complete market assessment. Route snapshot: 21 November 2026. Prepared offline from saved historical files; no external requests were made for this package.
+
+Scope and results
+27 saved routes: three named origin locations to the same nine public TÜV SÜD comparison sites. The source describes a limited public search, not a full register of TÜV SÜD sites or partners. These locations and routes do not establish customer or workshop relationships. No customer list or workshop-level data is supplied or inferred.
+
+Origin as reported                         <=15 minutes    >15 minutes
+HAS4, Kirchmeierstraße 20, Regensburg       3                6
+Brettner, Dallackenried 15, Kallmünz         0                9
+Hertel, Gewerbepark A12, Wörth an der Donau 0                9
+
+The threshold is inclusive: original duration <=900 seconds. It is applied to original seconds, not rounded minutes. A zero means none of the nine sampled destinations met the threshold in that direction and model; it does not mean no other sites or partners exist. Distance and time are road-model outputs, not straight-line circles or a 15-minute isochrone.
+
+Method and direction
+The historical TÜV SÜD-specific report explicitly specifies origin/target to TÜV SÜD site. The separate general project context describes another station-to-target dataset; these must not be reversed or combined. OSRM/FOSSGIS modelled driving on OpenStreetMap without live traffic. Times are estimates, not guarantees; source coordinates refer to sites/buildings, not verified entrances. Route URL coordinate order is longitude,latitude. A historical request URL is an audit reference only: opening it makes a new external request, and its response may differ from the saved result. No current routing is implied.
+
+Evidence and limitations
+The accompanying CSV preserves each saved duration, destination address, coordinates, site reference, saved route request, evidence status, and any official URL. The original report states six sites had map listings read, while three OSM sites remain candidates without completed independent confirmation. For the two Regensburg destinations the saved reference is an OSM object; the historical report separately says a Google listing was read, not that the OSM link itself proves that check. The official TÜV SÜD site was blocked at the historical check; official links are leads, not successfully read confirmation. No source or site was refreshed for this package. Historical map listings and URL references may have changed or become unavailable. Date is the report/route check date, not a separately verified publication or access date for every linked page.
+
+Gaps for review
+- Confirm present-day site identity, address, inspection services, affiliation, and operating status from authoritative public evidence; three candidates especially need independent confirmation.
+- Confirm origin and destination entrances and the required travel direction. Rerun dated routes if current conditions or reverse journeys are needed, with traffic assumptions agreed.
+- Expand the public-site search if comprehensive geographic coverage or the client’s other networks are required. TÜV SÜD comparison locations are not a replacement for the target-network list.
+- Customer relationships, private workshop data, live traffic and actual journey times are unknown and outside this sample. Do not infer them from proximity.
+
+Provenance
+Original historical report: Данные/Маршруты/TUVSUD_маршруты.md, sections for HAS4, Brettner and Hertel, and sources and limits.
+Original saved route records: Доказательства/TUVSUD_SCOPE_2026-11-21/routes.json. The project's historical_routes_data.json was checked equal to that original, all 27 coordinate pairs and threshold flags were validated; distances are formatted to at most four decimal places to remove floating-point artifacts.
+Historical evidence references for the two OSM-linked Regensburg listings: Доказательства/ROUTES_SYSTEMATIC_2026-11-21/google_object_checks/way_55097013.txt and way_92413430.txt; four additional saved map listings: Доказательства/ROUTES_RESOLVE_EIGHT_2026-11-21/4_maps.txt–7_maps.txt. These local evidence files are not included in this cleaned package and have not been independently re-reviewed for this packaging.
+
+© OpenStreetMap contributors, ODbL. Routing model: OSRM/FOSSGIS.
+Files: REVIEW.txt (this note); routes.csv (27 historical route records, UTF-8 with BOM); schaller_routes.csv (two separate later OSRM estimates for the unverified Schaller candidate). Schaller's two sampled sites are both within 15 minutes; live traffic and verified entrances are unavailable. Separate schaller_business_routes.csv contains four OSRM routes calculated 10 December 2026 for two workshop and two dealership candidates selected from a saved 21 November OSM extract; all four meet the inclusive 15-minute cutoff. OSM data and business status are historical and unverified, candidate selection is not exhaustive, and no customer relationships are established. The exact routing request timestamp and raw OSRM response were not retained for these two estimates. They are not part of the 27 historical routes. CSV URL fields are references, not an instruction to visit them.

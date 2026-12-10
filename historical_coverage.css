@@ -1,0 +1,22 @@
+#historical-coverage { margin: 1.5rem 0; }
+.historical-coverage {
+  color: #233a48;
+  background: #f5f9fa;
+  border: 1px solid #c9d9dd;
+  border-radius: 8px;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  font: 15px/1.5 system-ui, sans-serif;
+}
+.historical-coverage h2 { margin: 0 0 .35rem; font-size: 1.35rem; }
+.historical-coverage__scope, .historical-coverage__intro { margin: .3rem 0; }
+.historical-coverage__table-wrap { overflow-x: auto; margin: 1rem 0; }
+.historical-coverage table { width: 100%; border-collapse: collapse; background: #fff; }
+.historical-coverage caption { text-align: left; font-weight: 600; padding: .5rem 0; }
+.historical-coverage th, .historical-coverage td { padding: .55rem .7rem; border-bottom: 1px solid #dce6e8; text-align: right; vertical-align: top; }
+.historical-coverage th:first-child { text-align: left; }
+.historical-coverage thead th { color: #315b69; font-size: .88rem; }
+.historical-coverage tbody th { font-weight: 500; min-width: 14rem; }
+.historical-coverage__notes { border-left: 3px solid #6d929d; padding-left: 1rem; }
+.historical-coverage__notes h3 { font-size: 1rem; margin: 0; }
+.historical-coverage__notes ul { margin: .4rem 0; padding-left: 1.25rem; }
+.historical-coverage__notes p { overflow-wrap: anywhere; margin-bottom: 0; font-size: .85rem; }

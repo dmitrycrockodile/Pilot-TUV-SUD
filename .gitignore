@@ -1,0 +1,9 @@
+pilot.sqlite3
+pilot.sqlite3-*
+__pycache__/
+.env
+.env.*
+# Historical research may include personal or third-party material; review rights before sharing.
+historical_pilot_data.json
+historical_routes_data.json
+historical_coverage.json

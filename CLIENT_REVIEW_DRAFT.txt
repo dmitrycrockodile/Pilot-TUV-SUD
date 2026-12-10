@@ -1,0 +1,19 @@
+REGENSBURG INSPECTION STATION PILOT — REVIEW DRAFT
+
+Purpose
+This draft illustrates the proposed company/location database and proximity analysis. It is not a current, complete or independently verified market inventory. Review findings and sharing rights before sending externally.
+
+WP1 — company and location research
+The sample contains 13 historical addresses researched on 21–22 November 2026, not necessarily 13 independent operators, plus Schaller as a separate unverified 14th candidate. Affiliation is unknown; the reported own site returned 404 and remains a search lead. On 10 December 2026 AI reported one visible lane in Google Places photos, low confidence and unverified, not a total. The historical field-status assessment consists of 31 confirmed, 57 partial and 68 unknown labels across 156 address-field rows. These are historical evidence labels, not measured accuracy or current confirmation. WP1_COVERAGE_REVIEW.txt contains the field-by-field breakdown and limitations. WP1_client_review contains the underlying historical values and proposed company relationships, which remain unverified. Unknown is not No.
+
+WP2 — proximity sample
+For each of the 13 targets, a limited OSM sample selected up to two nearby named mapped workshops and two vehicle-sales candidates. OSRM returned 52 modeled routes, of which 47 are within 15 minutes. These are target-to-candidate road-model estimates without live traffic, not actual journey times. The candidate selection is limited and is not a complete 15-minute catchment. Business classification, operating status and customer relationship are not verified. The client location and customer lists were not supplied: public map candidates are not labeled as customers. Four additional OSRM routes from Schaller to two workshop and two dealer candidates are in wp2_historical_review/schaller_business_routes.csv; all are within 15 minutes. These candidates come from an older 21 November OSM extract, not a new complete search.
+
+Public TÜV SÜD comparison sites
+A separate historical sample contains 27 modeled routes from three targets to nine candidate sites, dated 21 November 2026. Two additional OSRM estimates for the unverified Schaller candidate appear in wp2_historical_review/schaller_routes.csv: Friedenstraße 6 at 4 min 37 sec / 2.42 km and Donaustaufer Straße 160 at 7 min 40 sec / 4.08 km. Both are within 15 minutes; entrance coordinates are unverified and live traffic is excluded. These two routes are a separate limited sample, not part of the 27 historical routes, and Schaller workshop/dealer routes are recorded separately. Public TÜV SÜD comparison coverage for all targets remains incomplete. See wp2_historical_review/REVIEW.txt and REVIEW_STATUS.txt.
+
+Sources and known review items
+WP1_client_review/READ_ME_FIRST.txt documents historical source matching and limitations. wp2_osm_review/READ_ME_FIRST.txt documents selection, routing and attribution: © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright. REVIEW_STATUS.txt records unresolved field differences, missing field-level URLs, potential business duplicates and route snapping anomalies. Some original notes are in Russian. Google photo AI estimates are not included in the historical coverage counts and are not verified lane totals.
+
+Before external distribution
+Review source validity and freshness, operator identity, route anomalies, possible duplicates, the source notes and any personal information, third-party usage rights and applicable OSM ODbL obligations. The sample does not establish market completeness, extraction accuracy, customer relationships or an actual 15-minute service area. This draft is not an approved final deliverable.
